@@ -18,6 +18,7 @@ class SplashScreen extends ConsumerStatefulWidget {
     super.key,
     this.nextRoute = '/welcome',
     this.maxDuration = const Duration(seconds: 10),
+    this.playbackSpeed = 1.5,
     this.assetPath = 'assets/videos/brand_splash.mp4',
     this.remoteUrl =
         'https://ik.imagekit.io/z5fowzj2wr/vibe_thrive_splash_v2.mp4',
@@ -25,6 +26,7 @@ class SplashScreen extends ConsumerStatefulWidget {
 
   final String nextRoute;
   final Duration maxDuration;
+  final double playbackSpeed;
   final String assetPath;
   final String remoteUrl;
 
@@ -75,6 +77,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
       await controller.setVolume(0);
       await controller.setLooping(false);
+      await controller.setPlaybackSpeed(widget.playbackSpeed);
       controller.addListener(_onVideoTick);
       await controller.play();
 

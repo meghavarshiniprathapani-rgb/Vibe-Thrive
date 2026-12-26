@@ -14,6 +14,7 @@ class AppConfig {
     required this.splashVideoAsset,
     required this.splashVideoUrl,
     required this.splashMaxDuration,
+    this.splashPlaybackSpeed = 1.5,
     required this.gstRate,
     required this.packagingFee,
     required this.standardDeliveryFee,
@@ -36,6 +37,7 @@ class AppConfig {
   final String splashVideoAsset;
   final String splashVideoUrl;
   final Duration splashMaxDuration;
+  final double splashPlaybackSpeed;
 
   // Pricing & policy fields — configurable placeholders until backend connects
   final double gstRate;
@@ -62,6 +64,7 @@ class AppConfig {
     splashVideoUrl:
         'https://ik.imagekit.io/z5fowzj2wr/vibe_thrive_splash_v2.mp4',
     splashMaxDuration: Duration(seconds: 10),
+    splashPlaybackSpeed: 1.5,
     gstRate: 0.05,
     packagingFee: 20.0,
     standardDeliveryFee: 39.0,

@@ -47,6 +47,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           child: SplashScreen(
             nextRoute: '/welcome',
             maxDuration: config.splashMaxDuration,
+            playbackSpeed: config.splashPlaybackSpeed,
             assetPath: config.splashVideoAsset,
             remoteUrl: config.splashVideoUrl,
           ),
