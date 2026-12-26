@@ -23,7 +23,7 @@ class WelcomeScreen extends ConsumerStatefulWidget {
 class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
   final _nameController = TextEditingController();
   final _emailController = TextEditingController();
-  final _phoneController = TextEditingController(text: '9845211904');
+  final _phoneController = TextEditingController();
   final _otpController = TextEditingController();
 
   _AuthMode _mode = _AuthMode.login;
